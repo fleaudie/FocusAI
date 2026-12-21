@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FocusAI</string>
+    <string name="app_tagline">Plan smarter. Focus deeper.</string>
+    <string name="app_version_format">Version %1$s</string>
+    <string name="app_info_error">Unable to load application information.</string>
+    <string name="retry">Retry</string>
+</resources>

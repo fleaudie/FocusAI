@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FocusAI.Base" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/focusai_launch_background</item>
+        <item name="android:statusBarColor">@color/focusai_launch_background</item>
+        <item name="android:navigationBarColor">@color/focusai_launch_background</item>
+        <item name="android:windowLightStatusBar">@bool/focusai_launch_light_bars</item>
+    </style>
+
+    <style name="Theme.FocusAI" parent="Theme.FocusAI.Base">
+        <item name="android:windowBackground">@drawable/focusai_launch_window</item>
+    </style>
+</resources>

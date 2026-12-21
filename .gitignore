@@ -1,0 +1,45 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Build outputs / credentials
+**/build/
+.kotlin/
+*.jks
+*.keystore
+key.properties
+keystore.properties
+secrets.properties
+.env
+.env.*
+__pycache__/
+*.pyc
+
+# Signed deliverables and additional private key formats
+*.apk
+*.aab
+*.apks
+*.p12
+*.pfx
+/app/release/
+
+# Local screenshot originals (curated copies are in docs/screenshots).
+/focusai-screens/
+
+# Additional private signing/export artifacts
+*.pem
+*.key
+*.dm
+/.venv/
